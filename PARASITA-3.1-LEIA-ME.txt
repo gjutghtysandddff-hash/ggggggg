@@ -1,0 +1,34 @@
+PARASITA 3.1 — PRIMEIRO MONSTRO
+
+Base: Minecraft Java 1.20.1 / Forge 47.2.0 / Java 17.
+
+PRESERVADO:
+- InfectionSporeItem.java e InfectionEvents.java originais.
+- Os itens spore, core e journal.
+- A aba PARASITA e os arquivos Gradle/Actions existentes.
+
+ADICIONADO:
+- Entidade parasita:parasite_monster.
+- Ovo de invocação na aba PARASITA.
+- 60 de vida, 7 de dano, velocidade 0.30 e resistência a empurrão.
+- Textura escura de 64x64 sem boca, olhos claros.
+
+COMANDOS:
+ /summon parasita:parasite_monster
+ /give @p parasita:parasite_spawn_egg
+
+LIMITES HONESTOS DESTA VERSÃO:
+- O mob ainda usa o modelo humanoide vanilla de zumbi com textura personalizada.
+- A sequência de casulo com câmera interna e a transformação do próprio jogador em monstro ainda não estão implementadas.
+- Não foi possível compilar aqui porque o ambiente não tem Gradle instalado. Faça push no GitHub e confira Actions antes de colocar no jogo.
+
+
+PARASITA 3.2 — SEQUÊNCIA INICIAL DE TRANSFORMAÇÃO
+- Segure o Núcleo Simbiótico e clique com o botão direito.
+- O jogador entra numa fase de casulo de aproximadamente 5 segundos (visão escura e movimento reduzido).
+- Ao final, o Parasita aparece na posição do jogador.
+- O jogador original e seu inventário são preservados.
+
+IMPORTANTE:
+Esta etapa implementa o início visual/temporal da transformação e a aparição do corpo do Parasita.
+Ainda não troca o jogador por uma entidade controlável nem implementa uma câmera interna personalizada.
